@@ -1,0 +1,827 @@
+{
+  "config" : {
+    "speedmentVersion" : "Speedment:3.2.10",
+    "appId" : "c3fac1f0-6c52-4ea4-8285-21322599cc0f",
+    "name" : "timecapsule",
+    "packageLocation" : "target/generated-sources/main/java/",
+    "packageName" : "com.example.timecapsule.persistence",
+    "id" : "timecapsule",
+    "enabled" : true,
+    "dbmses" : [
+      {
+        "port" : 5432,
+        "schemas" : [
+          {
+            "tables" : [
+              {
+                "primaryKeyColumns" : [
+                  {
+                    "name" : "id",
+                    "id" : "id",
+                    "ordinalPosition" : 1
+                  }
+                ],
+                "indexes" : [
+                  {
+                    "unique" : true,
+                    "name" : "app_user_email_key",
+                    "indexColumns" : [
+                      {
+                        "orderType" : "ASC",
+                        "name" : "email",
+                        "id" : "email",
+                        "ordinalPosition" : 1
+                      }
+                    ],
+                    "id" : "app_user_email_key"
+                  },
+                  {
+                    "unique" : true,
+                    "name" : "app_user_pkey",
+                    "indexColumns" : [
+                      {
+                        "orderType" : "ASC",
+                        "name" : "id",
+                        "id" : "id",
+                        "ordinalPosition" : 1
+                      }
+                    ],
+                    "id" : "app_user_pkey"
+                  }
+                ],
+                "isView" : false,
+                "columns" : [
+                  {
+                    "databaseType" : "java.util.UUID",
+                    "nullable" : false,
+                    "name" : "id",
+                    "id" : "id",
+                    "ordinalPosition" : 1
+                  },
+                  {
+                    "databaseType" : "java.lang.String",
+                    "nullable" : false,
+                    "name" : "email",
+                    "id" : "email",
+                    "ordinalPosition" : 2
+                  },
+                  {
+                    "databaseType" : "java.sql.Timestamp",
+                    "nullable" : false,
+                    "name" : "created_at",
+                    "id" : "created_at",
+                    "ordinalPosition" : 3
+                  }
+                ],
+                "name" : "app_user",
+                "id" : "app_user"
+              },
+              {
+                "primaryKeyColumns" : [
+                  {
+                    "name" : "installed_rank",
+                    "id" : "installed_rank",
+                    "ordinalPosition" : 1
+                  }
+                ],
+                "indexes" : [
+                  {
+                    "unique" : true,
+                    "name" : "flyway_schema_history_pk",
+                    "indexColumns" : [
+                      {
+                        "orderType" : "ASC",
+                        "name" : "installed_rank",
+                        "id" : "installed_rank",
+                        "ordinalPosition" : 1
+                      }
+                    ],
+                    "id" : "flyway_schema_history_pk"
+                  },
+                  {
+                    "unique" : false,
+                    "name" : "flyway_schema_history_s_idx",
+                    "indexColumns" : [
+                      {
+                        "orderType" : "ASC",
+                        "name" : "success",
+                        "id" : "success",
+                        "ordinalPosition" : 1
+                      }
+                    ],
+                    "id" : "flyway_schema_history_s_idx"
+                  }
+                ],
+                "isView" : false,
+                "columns" : [
+                  {
+                    "databaseType" : "java.lang.Integer",
+                    "typeMapper" : "com.speedment.runtime.typemapper.primitive.PrimitiveTypeMapper",
+                    "nullable" : false,
+                    "name" : "installed_rank",
+                    "id" : "installed_rank",
+                    "ordinalPosition" : 1
+                  },
+                  {
+                    "databaseType" : "java.lang.String",
+                    "nullable" : true,
+                    "name" : "version",
+                    "id" : "version",
+                    "ordinalPosition" : 2
+                  },
+                  {
+                    "databaseType" : "java.lang.String",
+                    "nullable" : false,
+                    "name" : "description",
+                    "id" : "description",
+                    "ordinalPosition" : 3
+                  },
+                  {
+                    "databaseType" : "java.lang.String",
+                    "nullable" : false,
+                    "name" : "type",
+                    "id" : "type",
+                    "ordinalPosition" : 4
+                  },
+                  {
+                    "databaseType" : "java.lang.String",
+                    "nullable" : false,
+                    "name" : "script",
+                    "id" : "script",
+                    "ordinalPosition" : 5
+                  },
+                  {
+                    "databaseType" : "java.lang.Integer",
+                    "nullable" : true,
+                    "name" : "checksum",
+                    "id" : "checksum",
+                    "ordinalPosition" : 6
+                  },
+                  {
+                    "databaseType" : "java.lang.String",
+                    "nullable" : false,
+                    "name" : "installed_by",
+                    "id" : "installed_by",
+                    "ordinalPosition" : 7
+                  },
+                  {
+                    "databaseType" : "java.sql.Timestamp",
+                    "nullable" : false,
+                    "name" : "installed_on",
+                    "id" : "installed_on",
+                    "ordinalPosition" : 8
+                  },
+                  {
+                    "databaseType" : "java.lang.Integer",
+                    "typeMapper" : "com.speedment.runtime.typemapper.primitive.PrimitiveTypeMapper",
+                    "nullable" : false,
+                    "name" : "execution_time",
+                    "id" : "execution_time",
+                    "ordinalPosition" : 9
+                  },
+                  {
+                    "databaseType" : "java.lang.Boolean",
+                    "typeMapper" : "com.speedment.runtime.typemapper.primitive.PrimitiveTypeMapper",
+                    "nullable" : false,
+                    "name" : "success",
+                    "id" : "success",
+                    "ordinalPosition" : 10
+                  }
+                ],
+                "name" : "flyway_schema_history",
+                "id" : "flyway_schema_history"
+              },
+              {
+                "primaryKeyColumns" : [
+                  {
+                    "name" : "id",
+                    "id" : "id",
+                    "ordinalPosition" : 1
+                  }
+                ],
+                "indexes" : [
+                  {
+                    "unique" : true,
+                    "name" : "location_pkey",
+                    "indexColumns" : [
+                      {
+                        "orderType" : "ASC",
+                        "name" : "id",
+                        "id" : "id",
+                        "ordinalPosition" : 1
+                      }
+                    ],
+                    "id" : "location_pkey"
+                  }
+                ],
+                "isView" : false,
+                "columns" : [
+                  {
+                    "databaseType" : "java.util.UUID",
+                    "nullable" : false,
+                    "name" : "id",
+                    "id" : "id",
+                    "ordinalPosition" : 1
+                  },
+                  {
+                    "databaseType" : "java.lang.String",
+                    "nullable" : false,
+                    "name" : "name",
+                    "id" : "name",
+                    "ordinalPosition" : 2
+                  },
+                  {
+                    "databaseType" : "java.lang.String",
+                    "nullable" : true,
+                    "name" : "address",
+                    "id" : "address",
+                    "ordinalPosition" : 3
+                  },
+                  {
+                    "databaseType" : "java.lang.String",
+                    "nullable" : true,
+                    "name" : "city",
+                    "id" : "city",
+                    "ordinalPosition" : 4
+                  },
+                  {
+                    "databaseType" : "java.lang.String",
+                    "nullable" : true,
+                    "name" : "country",
+                    "id" : "country",
+                    "ordinalPosition" : 5
+                  },
+                  {
+                    "databaseType" : "java.math.BigDecimal",
+                    "nullable" : true,
+                    "name" : "latitude",
+                    "id" : "latitude",
+                    "ordinalPosition" : 6
+                  },
+                  {
+                    "databaseType" : "java.math.BigDecimal",
+                    "nullable" : true,
+                    "name" : "longitude",
+                    "id" : "longitude",
+                    "ordinalPosition" : 7
+                  }
+                ],
+                "name" : "location",
+                "id" : "location"
+              },
+              {
+                "foreignKeys" : [
+                  {
+                    "foreignKeyColumns" : [
+                      {
+                        "foreignDatabaseName" : "timecapsule",
+                        "foreignSchemaName" : "public",
+                        "name" : "memory_id",
+                        "foreignColumnName" : "id",
+                        "id" : "memory_id",
+                        "foreignTableName" : "memory",
+                        "ordinalPosition" : 1
+                      }
+                    ],
+                    "name" : "media_file_memory_id_fkey",
+                    "id" : "media_file_memory_id_fkey"
+                  }
+                ],
+                "primaryKeyColumns" : [
+                  {
+                    "name" : "id",
+                    "id" : "id",
+                    "ordinalPosition" : 1
+                  }
+                ],
+                "indexes" : [
+                  {
+                    "unique" : true,
+                    "name" : "media_file_pkey",
+                    "indexColumns" : [
+                      {
+                        "orderType" : "ASC",
+                        "name" : "id",
+                        "id" : "id",
+                        "ordinalPosition" : 1
+                      }
+                    ],
+                    "id" : "media_file_pkey"
+                  },
+                  {
+                    "unique" : false,
+                    "name" : "ix_media_memory",
+                    "indexColumns" : [
+                      {
+                        "orderType" : "ASC",
+                        "name" : "memory_id",
+                        "id" : "memory_id",
+                        "ordinalPosition" : 1
+                      }
+                    ],
+                    "id" : "ix_media_memory"
+                  }
+                ],
+                "isView" : false,
+                "columns" : [
+                  {
+                    "databaseType" : "java.util.UUID",
+                    "nullable" : false,
+                    "name" : "id",
+                    "id" : "id",
+                    "ordinalPosition" : 1
+                  },
+                  {
+                    "databaseType" : "java.util.UUID",
+                    "nullable" : false,
+                    "name" : "memory_id",
+                    "id" : "memory_id",
+                    "ordinalPosition" : 2
+                  },
+                  {
+                    "databaseType" : "java.lang.String",
+                    "nullable" : false,
+                    "name" : "type",
+                    "id" : "type",
+                    "ordinalPosition" : 3
+                  },
+                  {
+                    "databaseType" : "java.lang.String",
+                    "nullable" : false,
+                    "name" : "storage_key",
+                    "id" : "storage_key",
+                    "ordinalPosition" : 4
+                  },
+                  {
+                    "databaseType" : "java.lang.String",
+                    "nullable" : false,
+                    "name" : "mime_type",
+                    "id" : "mime_type",
+                    "ordinalPosition" : 5
+                  },
+                  {
+                    "databaseType" : "java.lang.Long",
+                    "typeMapper" : "com.speedment.runtime.typemapper.primitive.PrimitiveTypeMapper",
+                    "nullable" : false,
+                    "name" : "byte_size",
+                    "id" : "byte_size",
+                    "ordinalPosition" : 6
+                  },
+                  {
+                    "databaseType" : "java.sql.Timestamp",
+                    "nullable" : false,
+                    "name" : "created_at",
+                    "id" : "created_at",
+                    "ordinalPosition" : 7
+                  },
+                  {
+                    "databaseType" : "java.sql.Timestamp",
+                    "nullable" : true,
+                    "name" : "captured_at",
+                    "id" : "captured_at",
+                    "ordinalPosition" : 8
+                  },
+                  {
+                    "databaseType" : "java.lang.Integer",
+                    "nullable" : true,
+                    "name" : "width",
+                    "id" : "width",
+                    "ordinalPosition" : 9
+                  },
+                  {
+                    "databaseType" : "java.lang.Integer",
+                    "nullable" : true,
+                    "name" : "height",
+                    "id" : "height",
+                    "ordinalPosition" : 10
+                  }
+                ],
+                "name" : "media_file",
+                "id" : "media_file"
+              },
+              {
+                "foreignKeys" : [
+                  {
+                    "foreignKeyColumns" : [
+                      {
+                        "foreignDatabaseName" : "timecapsule",
+                        "foreignSchemaName" : "public",
+                        "name" : "user_id",
+                        "foreignColumnName" : "id",
+                        "id" : "user_id",
+                        "foreignTableName" : "app_user",
+                        "ordinalPosition" : 1
+                      }
+                    ],
+                    "name" : "memory_user_id_fkey",
+                    "id" : "memory_user_id_fkey"
+                  },
+                  {
+                    "foreignKeyColumns" : [
+                      {
+                        "foreignDatabaseName" : "timecapsule",
+                        "foreignSchemaName" : "public",
+                        "name" : "location_id",
+                        "foreignColumnName" : "id",
+                        "id" : "location_id",
+                        "foreignTableName" : "location",
+                        "ordinalPosition" : 1
+                      }
+                    ],
+                    "name" : "memory_location_id_fkey",
+                    "id" : "memory_location_id_fkey"
+                  }
+                ],
+                "primaryKeyColumns" : [
+                  {
+                    "name" : "id",
+                    "id" : "id",
+                    "ordinalPosition" : 1
+                  }
+                ],
+                "indexes" : [
+                  {
+                    "unique" : true,
+                    "name" : "memory_pkey",
+                    "indexColumns" : [
+                      {
+                        "orderType" : "ASC",
+                        "name" : "id",
+                        "id" : "id",
+                        "ordinalPosition" : 1
+                      }
+                    ],
+                    "id" : "memory_pkey"
+                  },
+                  {
+                    "unique" : false,
+                    "name" : "ix_memory_user_happened",
+                    "indexColumns" : [
+                      {
+                        "orderType" : "ASC",
+                        "name" : "user_id",
+                        "id" : "user_id",
+                        "ordinalPosition" : 1
+                      },
+                      {
+                        "orderType" : "DESC",
+                        "name" : "happened_at",
+                        "id" : "happened_at",
+                        "ordinalPosition" : 2
+                      }
+                    ],
+                    "id" : "ix_memory_user_happened"
+                  }
+                ],
+                "isView" : false,
+                "columns" : [
+                  {
+                    "databaseType" : "java.util.UUID",
+                    "nullable" : false,
+                    "name" : "id",
+                    "id" : "id",
+                    "ordinalPosition" : 1
+                  },
+                  {
+                    "databaseType" : "java.util.UUID",
+                    "nullable" : false,
+                    "name" : "user_id",
+                    "id" : "user_id",
+                    "ordinalPosition" : 2
+                  },
+                  {
+                    "databaseType" : "java.lang.String",
+                    "nullable" : false,
+                    "name" : "title",
+                    "id" : "title",
+                    "ordinalPosition" : 3
+                  },
+                  {
+                    "databaseType" : "java.lang.String",
+                    "nullable" : true,
+                    "name" : "description",
+                    "id" : "description",
+                    "ordinalPosition" : 4
+                  },
+                  {
+                    "databaseType" : "java.sql.Timestamp",
+                    "nullable" : false,
+                    "name" : "happened_at",
+                    "id" : "happened_at",
+                    "ordinalPosition" : 5
+                  },
+                  {
+                    "databaseType" : "java.lang.String",
+                    "nullable" : false,
+                    "name" : "mood",
+                    "id" : "mood",
+                    "ordinalPosition" : 6
+                  },
+                  {
+                    "databaseType" : "java.sql.Timestamp",
+                    "nullable" : false,
+                    "name" : "created_at",
+                    "id" : "created_at",
+                    "ordinalPosition" : 7
+                  },
+                  {
+                    "databaseType" : "java.sql.Timestamp",
+                    "nullable" : false,
+                    "name" : "updated_at",
+                    "id" : "updated_at",
+                    "ordinalPosition" : 8
+                  },
+                  {
+                    "databaseType" : "java.util.UUID",
+                    "nullable" : true,
+                    "name" : "location_id",
+                    "id" : "location_id",
+                    "ordinalPosition" : 9
+                  }
+                ],
+                "name" : "memory",
+                "id" : "memory"
+              },
+              {
+                "foreignKeys" : [
+                  {
+                    "foreignKeyColumns" : [
+                      {
+                        "foreignDatabaseName" : "timecapsule",
+                        "foreignSchemaName" : "public",
+                        "name" : "memory_id",
+                        "foreignColumnName" : "id",
+                        "id" : "memory_id",
+                        "foreignTableName" : "memory",
+                        "ordinalPosition" : 1
+                      }
+                    ],
+                    "name" : "memory_tag_memory_id_fkey",
+                    "id" : "memory_tag_memory_id_fkey"
+                  },
+                  {
+                    "foreignKeyColumns" : [
+                      {
+                        "foreignDatabaseName" : "timecapsule",
+                        "foreignSchemaName" : "public",
+                        "name" : "tag_id",
+                        "foreignColumnName" : "id",
+                        "id" : "tag_id",
+                        "foreignTableName" : "tag",
+                        "ordinalPosition" : 1
+                      }
+                    ],
+                    "name" : "memory_tag_tag_id_fkey",
+                    "id" : "memory_tag_tag_id_fkey"
+                  }
+                ],
+                "primaryKeyColumns" : [
+                  {
+                    "name" : "memory_id",
+                    "id" : "memory_id",
+                    "ordinalPosition" : 1
+                  },
+                  {
+                    "name" : "tag_id",
+                    "id" : "tag_id",
+                    "ordinalPosition" : 2
+                  }
+                ],
+                "indexes" : [
+                  {
+                    "unique" : true,
+                    "name" : "memory_tag_pkey",
+                    "indexColumns" : [
+                      {
+                        "orderType" : "ASC",
+                        "name" : "memory_id",
+                        "id" : "memory_id",
+                        "ordinalPosition" : 1
+                      },
+                      {
+                        "orderType" : "ASC",
+                        "name" : "tag_id",
+                        "id" : "tag_id",
+                        "ordinalPosition" : 2
+                      }
+                    ],
+                    "id" : "memory_tag_pkey"
+                  }
+                ],
+                "isView" : false,
+                "columns" : [
+                  {
+                    "databaseType" : "java.util.UUID",
+                    "nullable" : false,
+                    "name" : "memory_id",
+                    "id" : "memory_id",
+                    "ordinalPosition" : 1
+                  },
+                  {
+                    "databaseType" : "java.util.UUID",
+                    "nullable" : false,
+                    "name" : "tag_id",
+                    "id" : "tag_id",
+                    "ordinalPosition" : 2
+                  }
+                ],
+                "name" : "memory_tag",
+                "id" : "memory_tag"
+              },
+              {
+                "foreignKeys" : [
+                  {
+                    "foreignKeyColumns" : [
+                      {
+                        "foreignDatabaseName" : "timecapsule",
+                        "foreignSchemaName" : "public",
+                        "name" : "user_id",
+                        "foreignColumnName" : "id",
+                        "id" : "user_id",
+                        "foreignTableName" : "app_user",
+                        "ordinalPosition" : 1
+                      }
+                    ],
+                    "name" : "profile_user_id_fkey",
+                    "id" : "profile_user_id_fkey"
+                  }
+                ],
+                "primaryKeyColumns" : [
+                  {
+                    "name" : "user_id",
+                    "id" : "user_id",
+                    "ordinalPosition" : 1
+                  }
+                ],
+                "indexes" : [
+                  {
+                    "unique" : true,
+                    "name" : "profile_pkey",
+                    "indexColumns" : [
+                      {
+                        "orderType" : "ASC",
+                        "name" : "user_id",
+                        "id" : "user_id",
+                        "ordinalPosition" : 1
+                      }
+                    ],
+                    "id" : "profile_pkey"
+                  }
+                ],
+                "isView" : false,
+                "columns" : [
+                  {
+                    "databaseType" : "java.util.UUID",
+                    "nullable" : false,
+                    "name" : "user_id",
+                    "id" : "user_id",
+                    "ordinalPosition" : 1
+                  },
+                  {
+                    "databaseType" : "java.lang.String",
+                    "nullable" : false,
+                    "name" : "display_name",
+                    "id" : "display_name",
+                    "ordinalPosition" : 2
+                  },
+                  {
+                    "databaseType" : "java.sql.Timestamp",
+                    "nullable" : false,
+                    "name" : "created_at",
+                    "id" : "created_at",
+                    "ordinalPosition" : 3
+                  },
+                  {
+                    "databaseType" : "java.sql.Timestamp",
+                    "nullable" : false,
+                    "name" : "updated_at",
+                    "id" : "updated_at",
+                    "ordinalPosition" : 4
+                  },
+                  {
+                    "databaseType" : "java.lang.String",
+                    "nullable" : true,
+                    "name" : "timezone",
+                    "id" : "timezone",
+                    "ordinalPosition" : 5
+                  },
+                  {
+                    "databaseType" : "java.lang.String",
+                    "nullable" : true,
+                    "name" : "language",
+                    "id" : "language",
+                    "ordinalPosition" : 6
+                  },
+                  {
+                    "databaseType" : "java.lang.String",
+                    "nullable" : true,
+                    "name" : "avatar_key",
+                    "id" : "avatar_key",
+                    "ordinalPosition" : 7
+                  }
+                ],
+                "name" : "profile",
+                "id" : "profile"
+              },
+              {
+                "foreignKeys" : [
+                  {
+                    "foreignKeyColumns" : [
+                      {
+                        "foreignDatabaseName" : "timecapsule",
+                        "foreignSchemaName" : "public",
+                        "name" : "user_id",
+                        "foreignColumnName" : "id",
+                        "id" : "user_id",
+                        "foreignTableName" : "app_user",
+                        "ordinalPosition" : 1
+                      }
+                    ],
+                    "name" : "tag_user_id_fkey",
+                    "id" : "tag_user_id_fkey"
+                  }
+                ],
+                "primaryKeyColumns" : [
+                  {
+                    "name" : "id",
+                    "id" : "id",
+                    "ordinalPosition" : 1
+                  }
+                ],
+                "indexes" : [
+                  {
+                    "unique" : true,
+                    "name" : "tag_pkey",
+                    "indexColumns" : [
+                      {
+                        "orderType" : "ASC",
+                        "name" : "id",
+                        "id" : "id",
+                        "ordinalPosition" : 1
+                      }
+                    ],
+                    "id" : "tag_pkey"
+                  },
+                  {
+                    "unique" : true,
+                    "name" : "ux_tag_user_name_ci",
+                    "indexColumns" : [
+                      {
+                        "orderType" : "ASC",
+                        "name" : "user_id",
+                        "id" : "user_id",
+                        "ordinalPosition" : 1
+                      },
+                      {
+                        "orderType" : "ASC",
+                        "name" : "lower((name)::text)",
+                        "id" : "lower((name)::text)",
+                        "ordinalPosition" : 2
+                      }
+                    ],
+                    "id" : "ux_tag_user_name_ci"
+                  }
+                ],
+                "isView" : false,
+                "columns" : [
+                  {
+                    "databaseType" : "java.util.UUID",
+                    "nullable" : false,
+                    "name" : "id",
+                    "id" : "id",
+                    "ordinalPosition" : 1
+                  },
+                  {
+                    "databaseType" : "java.util.UUID",
+                    "nullable" : false,
+                    "name" : "user_id",
+                    "id" : "user_id",
+                    "ordinalPosition" : 2
+                  },
+                  {
+                    "databaseType" : "java.lang.String",
+                    "nullable" : false,
+                    "name" : "name",
+                    "id" : "name",
+                    "ordinalPosition" : 3
+                  }
+                ],
+                "name" : "tag",
+                "id" : "tag"
+              }
+            ],
+            "name" : "public",
+            "id" : "public",
+            "enabled" : true
+          }
+        ],
+        "name" : "timecapsule",
+        "typeName" : "PostgreSQL",
+        "ipAddress" : "127.0.0.1",
+        "id" : "timecapsule",
+        "enabled" : true,
+        "username" : "timecapsule"
+      }
+    ]
+  }
+}
